@@ -11,7 +11,11 @@ An AI-assisted, full-stack product catalogue built with React, TypeScript, and N
 - Customer enquiry form with email notifications.
 - Loading, error, empty, and not-found states.
 - Responsive layout and basic accessibility support.
+  
   <img width="1326" height="2634" alt="image" src="https://github.com/user-attachments/assets/6554ba7f-44d3-4e51-b7a8-77904a5d3318" />
+
+  <img width="1326" height="2097" alt="image" src="https://github.com/user-attachments/assets/f38bb192-9b02-4c13-9894-b8aba3eda4b7" />
+
 
 
 ## Tech Stack
